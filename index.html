@@ -36,6 +36,7 @@
   <meta property="og:image" content="https://yashin.jp/product-side.jpg" />
   <meta property="og:image:width" content="1400" />
   <meta property="og:image:height" content="933" />
+  <meta property="og:image:alt" content="Yashinのオーダーメイド スピードスケートシューズの側面" />
   <meta name="twitter:card" content="summary_large_image" />
   <script type="application/ld+json">
 [
@@ -228,6 +229,8 @@
       animation: fadeUp 1s 0.8s forwards;
     }
     .hero-title em { font-style: italic; color: var(--charcoal); }
+    /* SEO: 検索語を含む行を h1 にする（見た目は説明文の1行目のまま） */
+    .hero-h1 { display: block; margin: 0; font: inherit; letter-spacing: inherit; color: inherit; }
     .hero-bottom {
       margin-top: auto;
       display: flex;
@@ -843,13 +846,9 @@
   <section class="hero" style="border-top:none;">
     <div class="hero-bg"></div>
 
-    <h1 class="hero-title" data-i18n="hero-title">新モデル<br><em>まもなく</em>予約開始</h1>
+    <p class="hero-title" data-i18n="hero-title">新モデル<br><em>まもなく</em>予約開始</p>
     <div class="hero-bottom">
-      <p class="hero-body" data-i18n="hero-body">
-        完全オーダーメイドのスピードスケートシューズ<br>
-        職人監修 × 3Dプリント技術<br>
-        初回は50足限定。2027年7月から順次お届けします。
-      </p>
+      <div class="hero-body" data-i18n="hero-body"><h1 class="hero-h1">完全オーダーメイドのスピードスケートシューズ</h1>職人監修 × 3Dプリント技術<br>初回は50足限定。2027年7月から順次お届けします。</div>
     </div>
     <div class="hero-cta-bottom">
       <a href="#preorder" class="btn-primary" data-i18n="hero-cta">まもなく予約開始</a>
@@ -1073,7 +1072,7 @@
       ja: {
         'nav-about':    'About',
         'hero-title':   '新モデル<br><em>まもなく</em>予約開始',
-        'hero-body':    '完全オーダーメイドのスピードスケートシューズ<br>職人監修 × 3Dプリント技術<br>初回は50足限定。2027年7月から順次お届けします。',
+        'hero-body':    '<h1 class="hero-h1">完全オーダーメイドのスピードスケートシューズ</h1>職人監修 × 3Dプリント技術<br>初回は50足限定。2027年7月から順次お届けします。',
         'hero-cta':     'まもなく予約開始',
         'scroll':       'スクロール',
         'what-title':   'あなたが成長すれば、<br>理想の<em>一足</em>も変わる。',
@@ -1135,7 +1134,7 @@
       en: {
         'nav-about':    'About',
         'hero-title':   'New model. <br><em>Pre-orders opening soon.</em>',
-        'hero-body':    'Fully custom speed skating boots.<br>Master craftsmanship × 3D printing.<br>First batch limited to 50 pairs. Delivery from July 2027.',
+        'hero-body':    '<h1 class="hero-h1">Fully custom speed skating boots.</h1>Master craftsmanship × 3D printing.<br>First batch limited to 50 pairs. Delivery from July 2027.',
         'hero-cta':     'Pre-orders opening soon',
         'scroll':       'Scroll',
         'what-title':   'As you grow,<br>your ideal fit <em>changes.</em>',
